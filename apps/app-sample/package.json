@@ -39,7 +39,7 @@
     "@json2csv/plainjs": "^7.0.6",
     "csv-parse": "^6.2.1",
     "fido2-lib": "^3.5.9",
-    "pdfkit": "^0.18.0",
+    "pdfkit": "^0.19.1",
     "selfsigned": "^5.5.0"
   }
 }
